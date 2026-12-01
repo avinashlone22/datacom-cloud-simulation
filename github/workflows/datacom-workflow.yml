@@ -1,0 +1,16 @@
+name: Datacom Cloud Workflow
+
+on:
+  push:
+    branches: [ "main", "master" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository code
+      uses: actions/checkout@v4
+
+    - name: Run a simple echo command
+      run: echo "Hello WCD Bank! GitHub Actions workflow is running successfully."
